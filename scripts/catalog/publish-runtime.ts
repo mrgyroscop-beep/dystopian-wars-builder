@@ -1,4 +1,5 @@
 import { countShipLibraryEntries } from "../../src/application/ships/ship-library";
+import { enrichReviewedRules } from "../../src/domain/catalog/reviewed-rule-updates";
 import { createHash, randomUUID } from "node:crypto";
 import { mkdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -54,12 +55,14 @@ const imported = await buildDataset(lock, sources, provenance);
 const graphJson = imported.files.get("catalog.json");
 if (!graphJson) throw new Error("Imported catalog graph is missing");
 
-const normalized = enrichCommonwealthOrbat(
-  enrichBattlefleetCatalog(
-    normalizeCatalog({
-      graph: JSON.parse(graphJson) as LosslessGraph,
-      source: imported.manifest.source.resolved,
-    }),
+const normalized = enrichReviewedRules(
+  enrichCommonwealthOrbat(
+    enrichBattlefleetCatalog(
+      normalizeCatalog({
+        graph: JSON.parse(graphJson) as LosslessGraph,
+        source: imported.manifest.source.resolved,
+      }),
+    ),
   ),
 );
 const hasher: ContentHasher = {

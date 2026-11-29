@@ -8,8 +8,6 @@ import { rulesCorpus } from "./rules-corpus.generated";
 const MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const MAX_SOURCES = 6;
 const MIN_SOURCE_SCORE = 10;
-const GLOSSARY_URL =
-  "https://www.warcradle.com/assets/warcradleGames/dystopianWars/pdfs/essentials/DW4-Rules-Glossary-v4.04-Beta_W.pdf";
 const translatedRuleAliases = [
   { title: "All Around", pattern: /(?:кругов\p{L}*|всесторонн\p{L}*)/u },
   { title: "Torpedo", pattern: /торпед\p{L}*/u },
@@ -188,7 +186,7 @@ assistantRoutes.post("/ask", async (context) => {
       excerpt: source.text.length > 360 ? `${source.text.slice(0, 357)}…` : source.text,
       factions: [...source.factions],
       page: source.page,
-      url: source.page ? `${GLOSSARY_URL}#page=${source.page}` : GLOSSARY_URL,
+      url: source.page ? `${source.sourceUrl}#page=${source.page}` : source.sourceUrl,
     })),
   });
 });

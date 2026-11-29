@@ -66,9 +66,8 @@ export async function listShipLibraryFactions(
   );
 }
 
-export function countShipLibraryEntries(catalog: DomainCatalog, factionLabel: string): number {
-  const slug = compact(factionLabel);
-  return libraryUnits(catalog, cards[slug] ?? {}, fixtureAliases[slug] ?? {}).length;
+export function countShipLibraryEntries(catalog: DomainCatalog, _factionLabel: string): number {
+  return libraryUnits(catalog).length;
 }
 
 export async function openShipLibrary(
@@ -81,28 +80,25 @@ export async function openShipLibrary(
   const catalog = await dependencies.catalogGateway.load(setup.contentVersion, factionId);
   const factionSlug = compact(setupFaction.label);
   const mappedCards = cards[factionSlug] ?? {};
-  const ships = libraryUnits(catalog, mappedCards, fixtureAliases[factionSlug] ?? {}).flatMap(
-    (entity) => {
-      const key = compact(entity.label.plainText);
-      const orbatPageUrl = mappedCards[key] ?? fixtureAliases[factionSlug]?.[key];
-      if (!orbatPageUrl) return [];
-      const categories = entity.categoryIds
-        .map((id) => catalog.entities[id]?.label.plainText ?? "")
-        .filter(Boolean);
-      return [
-        {
-          id: entity.id,
-          name: entity.label.plainText || entity.labels.fallbackLabel,
-          category: categoryFor(entity, categories),
-          role: entity.attributes.role || categories[0] || "Ship",
-          platform: entity.attributes.platform || platformFor(categories),
-          points: entityCost(entity, catalog, "points"),
-          victoryPoints: entityCost(entity, catalog, "victory-points"),
-          orbatPageUrl,
-        } satisfies ShipLibraryItem,
-      ];
-    },
-  );
+  const ships = libraryUnits(catalog).flatMap((entity) => {
+    const key = compact(entity.label.plainText);
+    const orbatPageUrl = mappedCards[key] ?? fixtureAliases[factionSlug]?.[key] ?? "";
+    const categories = entity.categoryIds
+      .map((id) => catalog.entities[id]?.label.plainText ?? "")
+      .filter(Boolean);
+    return [
+      {
+        id: entity.id,
+        name: entity.label.plainText || entity.labels.fallbackLabel,
+        category: categoryFor(entity, categories),
+        role: entity.attributes.role || categories[0] || "Ship",
+        platform: entity.attributes.platform || platformFor(categories),
+        points: entityCost(entity, catalog, "points"),
+        victoryPoints: entityCost(entity, catalog, "victory-points"),
+        orbatPageUrl,
+      } satisfies ShipLibraryItem,
+    ];
+  });
   const session = {
     contentVersion: setup.contentVersion,
     faction: { id: setupFaction.id, label: setupFaction.label, shipCount: ships.length },
@@ -148,18 +144,8 @@ export function filterShipLibrary(
     });
 }
 
-function libraryUnits(
-  catalog: DomainCatalog,
-  mappedCards: Readonly<Record<string, string>>,
-  aliases: Readonly<Record<string, string>>,
-): DomainEntity[] {
-  return Object.values(catalog.entities).filter(
-    (entity) =>
-      entity.kind === "Unit" &&
-      Boolean(
-        mappedCards[compact(entity.label.plainText)] ?? aliases[compact(entity.label.plainText)],
-      ),
-  );
+function libraryUnits(catalog: DomainCatalog): DomainEntity[] {
+  return Object.values(catalog.entities).filter((entity) => entity.kind === "Unit");
 }
 
 function categoryFor(entity: DomainEntity, categories: readonly string[]): FleetCategory {

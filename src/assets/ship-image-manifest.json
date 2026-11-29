@@ -1109,7 +1109,9 @@
       },
       "valkyriehuntrotor": {
         "imageIndex": 8,
-        "url": "/ships/imperium/61.webp"
+        "url": "/ships/imperium/61.webp",
+        "sourceUrl": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Imperium_V4.01-Beta.pdf",
+        "note": "Verified artwork retained: locked 4.01 contains a newspaper placeholder."
       },
       "europagrandconveyor": {
         "imageIndex": 8,
@@ -1299,7 +1301,224 @@
         "url": "/ships/sultanate/64.webp"
       }
     },
-    "union": {}
+    "union": {
+      "americaspecialoperationsvessel": {
+        "imageIndex": 6,
+        "url": "/ships/union/20.webp"
+      },
+      "columbiaheavybattleship": {
+        "imageIndex": 6,
+        "url": "/ships/union/21.webp"
+      },
+      "constitutionbattleship": {
+        "imageIndex": 6,
+        "url": "/ships/union/22.webp"
+      },
+      "custodianaircruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/23.webp"
+      },
+      "destinyskyfortress": {
+        "imageIndex": 6,
+        "url": "/ships/union/24.webp"
+      },
+      "enterpriseheavycarrier": {
+        "imageIndex": 6,
+        "url": "/ships/union/25.webp"
+      },
+      "gothamassaultcarrier": {
+        "imageIndex": 6,
+        "url": "/ships/union/26.webp"
+      },
+      "independencebattlecruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/27.webp"
+      },
+      "libertybattlecarrier": {
+        "imageIndex": 6,
+        "url": "/ships/union/28.webp"
+      },
+      "senatorcommandcruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/29.webp"
+      },
+      "ventureassaultaircruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/30.webp"
+      },
+      "chicagocruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/31.webp"
+      },
+      "constellationairship": {
+        "imageIndex": 6,
+        "url": "/ships/union/32.webp"
+      },
+      "discoveryarccruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/33.webp"
+      },
+      "excelsiorheavyaircruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/34.webp"
+      },
+      "lexingtonheavycruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/35.webp"
+      },
+      "philadelphiaheavyarccruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/36.webp"
+      },
+      "ticonderogaassaultairship": {
+        "imageIndex": 6,
+        "url": "/ships/union/37.webp"
+      },
+      "yorktowncruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/38.webp"
+      },
+      "bogotacarryallrotor": {
+        "imageIndex": 6,
+        "url": "/ships/union/39.webp"
+      },
+      "defiantdestroyer": {
+        "imageIndex": 6,
+        "url": "/ships/union/40.webp"
+      },
+      "farragutfrigate": {
+        "imageIndex": 6,
+        "url": "/ships/union/41.webp"
+      },
+      "gettysburgheavymonitor": {
+        "imageIndex": 6,
+        "url": "/ships/union/42.webp"
+      },
+      "johnhenryvitruviancolossus": {
+        "imageIndex": 6,
+        "url": "/ships/union/43.webp"
+      },
+      "patriotautomata": {
+        "imageIndex": 6,
+        "url": "/ships/union/44.webp"
+      },
+      "reliantmonitor": {
+        "imageIndex": 6,
+        "url": "/ships/union/45.webp"
+      },
+      "offshoredefenceplatform": {
+        "imageIndex": 6,
+        "url": "/ships/union/46.webp"
+      },
+      "farpointbunkerplatform": {
+        "imageIndex": 6,
+        "url": "/ships/union/47.webp"
+      },
+      "offshoreheavyplatform": {
+        "imageIndex": 6,
+        "url": "/ships/union/48.webp"
+      },
+      "midwayheavylandingship": {
+        "imageIndex": 6,
+        "url": "/ships/union/49.webp"
+      },
+      "nashvilleheavysupportship": {
+        "imageIndex": 6,
+        "url": "/ships/union/50.webp"
+      },
+      "rangeraircarrier": {
+        "imageIndex": 6,
+        "url": "/ships/union/52.webp"
+      },
+      "roanokecarrier": {
+        "imageIndex": 6,
+        "url": "/ships/union/53.webp"
+      },
+      "saratogaassaultcruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/54.webp"
+      },
+      "stewardairship": {
+        "imageIndex": 6,
+        "url": "/ships/union/55.webp"
+      },
+      "sumterlandingship": {
+        "imageIndex": 6,
+        "url": "/ships/union/56.webp"
+      },
+      "ussindianapolisindependenceclassbattlecruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/58.webp"
+      },
+      "ussmexicoconstitutionclassbattleship": {
+        "imageIndex": 6,
+        "url": "/ships/union/59.webp"
+      },
+      "ussriograndeindependanceclassbattlecruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/60.webp"
+      },
+      "washingtonmissilecruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/61.webp"
+      },
+      "bostonarcfrigate": {
+        "imageIndex": 6,
+        "url": "/ships/union/62.webp"
+      },
+      "cheyennesubmarine": {
+        "imageIndex": 6,
+        "url": "/ships/union/63.webp"
+      },
+      "intrepidlightcruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/64.webp"
+      },
+      "puritanautomatasubmarine": {
+        "imageIndex": 6,
+        "url": "/ships/union/65.webp"
+      },
+      "akronrotor": {
+        "imageIndex": 6,
+        "url": "/ships/union/66.webp"
+      },
+      "californiasupplycruiser": {
+        "imageIndex": 6,
+        "url": "/ships/union/67.webp"
+      },
+      "europagrandconveyor": {
+        "imageIndex": 6,
+        "url": "/ships/union/68.webp"
+      },
+      "frontierplatformtransport": {
+        "imageIndex": 6,
+        "url": "/ships/union/69.webp"
+      },
+      "hermessupplyfreighter": {
+        "imageIndex": 6,
+        "url": "/ships/union/70.webp"
+      },
+      "montgomeryrepairship": {
+        "imageIndex": 6,
+        "url": "/ships/union/71.webp"
+      },
+      "providencemerchantman": {
+        "imageIndex": 6,
+        "url": "/ships/union/72.webp"
+      },
+      "offshoresupplyplatform": {
+        "imageIndex": 6,
+        "url": "/ships/union/73.webp"
+      },
+      "titanmassconveyor": {
+        "imageIndex": 6,
+        "url": "/ships/union/74.webp"
+      },
+      "springfieldcorvette": {
+        "imageIndex": 6,
+        "url": "/ships/union/51.webp"
+      }
+    }
   },
   "missing": {
     "alliance": [],
@@ -1309,23 +1528,7 @@
     "enlightened": [],
     "imperium": [],
     "sultanate": [],
-    "union": [
-      "americaspecialoperationsvessel",
-      "chicagocruiser",
-      "columbiaheavybattleship",
-      "constellationairship",
-      "constitutionbattleship",
-      "custodianaircruiser",
-      "destinyskyfortress",
-      "discoveryarccruiser",
-      "enterpriseheavycarrier",
-      "excelsiorheavyaircruiser",
-      "gothamassaultcarrier",
-      "independencebattlecruiser",
-      "libertybattlecarrier",
-      "senatorcommandcruiser",
-      "ventureassaultaircruiser"
-    ]
+    "union": []
   },
   "sources": {
     "alliance": {
@@ -1345,7 +1548,7 @@
     },
     "empire": {
       "mappedCards": 59,
-      "sha256": "365800226de41046054f74bfb9e98855264894b856f6881ca985813eb9667ad7",
+      "sha256": "6b0e729d51f7504c292474e08296c15ef5a7ad1e0bc828d0ad3ed744065ce5a6",
       "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Empire_Full-4.01.pdf"
     },
     "enlightened": {
@@ -1355,8 +1558,8 @@
     },
     "imperium": {
       "mappedCards": 39,
-      "sha256": "33fe5f867870dfdf81e97b5d00c41375a1e1e9ece547fb26b5cef6f57e480737",
-      "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Imperium_V4.01-Beta.pdf"
+      "sha256": "d6d7b78166cb0b2cc86c88b92333c709b001a3f6ebf4352946daf2334f39ee88",
+      "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Imperium_V4.01.pdf"
     },
     "sultanate": {
       "mappedCards": 42,
@@ -1364,9 +1567,9 @@
       "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Sultanate-4.01_W.pdf"
     },
     "union": {
-      "mappedCards": 15,
-      "sha256": "f89137474fe1e7b88cd300c0f621fe2e0523aa19690508352cc30576389a4afd",
-      "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Union-4.00a_W.pdf"
+      "mappedCards": 54,
+      "sha256": "167d0a6916539a9f748df0ef4dbceed5396f9d11f73e1b13f333c2cf1e426dbb",
+      "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Union-v4.01-BETA.pdf"
     }
   }
 }

@@ -64,13 +64,13 @@ MODEL_IMAGE_INDEX: dict[str, int | None] = {
     "enlightened": 7,
     "imperium": -1,
     "sultanate": 7,
-    "union": None,
+    "union": -1,
 }
 
 
 def model_image_index(slug: str, page_number: int, image_count: int) -> int | None:
-    if slug == "imperium" and page_number == 49:
-        # Munich has a newspaper placeholder, not model artwork, in 4.01 Beta.
+    if slug == "imperium" and page_number in {49, 61}:
+        # Munich and Valkyrie have newspaper placeholders in locked 4.01.
         return None
     if slug == "commonwealth" and page_number == 58:
         # Marena omits the first background layer in Commonwealth 4.01.
@@ -177,6 +177,14 @@ def main() -> None:
                 "sourceUrl": "https://theninthfleet.co.uk/images/dystopian-wars/imperium/munich.jpg",
             }
             missing = [key for key in missing if key != "munichaerialdestroyer"]
+        if slug == "imperium" and (OUTPUT / slug / "61.webp").is_file():
+            found["valkyriehuntrotor"] = {
+                "imageIndex": 8,
+                "url": "/ships/imperium/61.webp",
+                "sourceUrl": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Imperium_V4.01-Beta.pdf",
+                "note": "Verified artwork retained: locked 4.01 contains a newspaper placeholder.",
+            }
+            missing = [key for key in missing if key != "valkyriehuntrotor"]
         result["images"][slug] = found
         result["missing"][slug] = sorted(missing)
         print(f"{slug}: {len(found)} images, {len(missing)} missing")

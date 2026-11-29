@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Sentinel Generator",
+    "text": "This is a Generator and grants the following Unit Benefit: This model, and all friendly models with the same Positional Trait within 7 inches, are Protected. Each time a Protected model is selected as the Initial Target of an Attack action, its Admiral can place a card from their Hand face-down next to it. If they do so, do not make a Resistance Roll. Instead, after the opposing Admiral has made their Action Roll, reveal the card and negate a number of Hits equal to its Value. That card is then discarded.",
+    "page": 25,
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/pdfs/essentials/DW4-Rules-Glossary-v4.06-BETA_W.pdf",
+    "ruTitle": "Генератор «Страж»",
+    "ruText": "Это генератор, предоставляющий Unit Benefit. Эта модель и все дружественные модели с таким же Positional Trait в пределах 7″ защищены. Когда защищённую модель выбирают первоначальной целью Attack, её адмирал может положить рядом карту с руки лицом вниз. В этом случае Resistance Roll не выполняется. После Action Roll противника раскройте карту и отмените число попаданий, равное её значению. Затем сбросьте карту."
+  },
+  {
+    "title": "Bogota Launchers",
+    "text": "Once per game, as a Special Action, this model’s unit can Launch the Bogotas. Set up a new unit of 4 Bogota Carryall Rotors. Each model must be placed within 4 inches of a model in the active unit and no model can be placed within 1 inch of a model outside the active unit. Mark the new unit with an Activated status token. It is a fully-fledged unit within this Admiral’s Force and can be activated as normal from the next round onwards.",
+    "page": 5,
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/pdfs/essentials/DW4-Rules-Glossary-v4.06-BETA_W.pdf",
+    "ruTitle": "Пусковые установки Bogota",
+    "ruText": "Один раз за игру отряд этой модели может специальным действием выпустить Bogota. Выставьте новый отряд из 4 Bogota Carryall Rotors: каждую модель в пределах 4″ от модели активного отряда и не ближе 1″ к любой модели вне активного отряда. Новый отряд получает жетон Activated, входит в состав сил этого адмирала и со следующего раунда активируется как обычно."
+  },
+  {
+    "title": "Action Limit — Rulebook 4.01 Errata",
+    "text": "During the Action Step of a unit’s Activation, it can make a number of Actions equal to its Action Limit rating. A unit’s Action Limit rating cannot be modified below 1.",
+    "page": 1,
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/pdfs/essentials/DW-Rule-Book-A4-Errata_V4.01_W.pdf",
+    "ruTitle": "Лимит действий отряда — Errata 4.01",
+    "ruText": "В Action Step своей активации отряд выполняет число действий, равное его Action Limit. Это характеристика отряда. Её нельзя снизить ниже 1."
+  },
+  {
+    "title": "Ram Disengage — Rulebook 4.01 Errata",
+    "text": "Correction to page 83, Disengage: The target model moves 1 inch directly away from the Ramming model.",
+    "page": 2,
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/pdfs/essentials/DW-Rule-Book-A4-Errata_V4.01_W.pdf",
+    "ruTitle": "Таран: разъединение — Errata 4.01",
+    "ruText": "Исправление стр. 83, Disengage: целевая модель перемещается на 1″ прямо от таранящей модели. Направление определяется положением таранящей модели, а не кормой цели."
+  },
+  {
+    "title": "Hazard — Rulebook 4.01 Errata",
+    "text": "In the Consolidation Step of this model’s Activation, it gains 1 level of Disorder for each Hazard token it has. In addition, a model with a Hazard token cannot Rally.",
+    "page": 2,
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/pdfs/essentials/DW-Rule-Book-A4-Errata_V4.01_W.pdf",
+    "ruTitle": "Hazard — Errata 4.01",
+    "ruText": "В Consolidation Step своей активации модель получает 1 уровень Disorder за каждый свой жетон Hazard. Кроме того, модель с жетоном Hazard не может выполнять Rally."
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "key": "rulebook",
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/pdfs/essentials/DW-Rule-Book-Web-4.01-Full_W-compressed.pdf",
+    "sha256": "6efbe43cb4f5ff3331799c7ec8cddcc8b75acde42caa8ed2c9b14772396ec267",
+    "pages": 159
+  },
+  {
+    "key": "glossary",
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/pdfs/essentials/DW4-Rules-Glossary-v4.06-BETA_W.pdf",
+    "sha256": "6bb72c1a40bdf53a07fa0654ae1a3e629e4760d2977b52da29ebf26fdded6f3b",
+    "pages": 36
+  },
+  {
+    "key": "errata",
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/pdfs/essentials/DW-Rule-Book-A4-Errata_V4.01_W.pdf",
+    "sha256": "9a2aaab911af11f60fbdf42f821682db1bd390e7fcd38d064bde63159ceb637b",
+    "pages": 3
+  },
+  {
+    "key": "model-count",
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/pdfs/essentials/DW4-Model-Count-Review_LR.pdf",
+    "sha256": "de9e20bb07242e4652142edae8e4010e736ab03fe84f45dda0081079cc5fba54",
+    "pages": 21
+  },
+  {
+    "key": "alliance",
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Alliance-4.01_W.pdf",
+    "sha256": "210fb0ca29859b5d3da461cdaa64b73f7215e9d06b511072917c41c306b39579",
+    "pages": 94
+  },
+  {
+    "key": "commonwealth",
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Commonwealth-4.01_W.pdf",
+    "sha256": "68e925dd0273fb046cb9b10b1f5b76f088aa52efb147703d502b402bf91bba87",
+    "pages": 98
+  },
+  {
+    "key": "crown",
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Crown_Full-4.02c_W.pdf",
+    "sha256": "df86b7ade449fafb96a0458faab06c4371a0a17da666533b9200ad1ffe6cae02",
+    "pages": 99
+  },
+  {
+    "key": "empire",
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Empire_Full-4.01.pdf",
+    "sha256": "6b0e729d51f7504c292474e08296c15ef5a7ad1e0bc828d0ad3ed744065ce5a6",
+    "pages": 117
+  },
+  {
+    "key": "enlightened",
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Enlightened-v4.01_W_Compressed-further.pdf",
+    "sha256": "a302f04083c1ae8e38c0df1145c2c3b21b36694d1833ea7ca7131a357dbb6bfa",
+    "pages": 92
+  },
+  {
+    "key": "imperium",
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Imperium_V4.01.pdf",
+    "sha256": "d6d7b78166cb0b2cc86c88b92333c709b001a3f6ebf4352946daf2334f39ee88",
+    "pages": 101
+  },
+  {
+    "key": "sultanate",
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Sultanate-4.01_W.pdf",
+    "sha256": "362cc06ab94e5b5650f136e743bd6f91b46b4431c424cf04186ef4bc4cfa35b6",
+    "pages": 98
+  },
+  {
+    "key": "union",
+    "url": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Union-v4.01-BETA.pdf",
+    "sha256": "167d0a6916539a9f748df0ef4dbceed5396f9d11f73e1b13f333c2cf1e426dbb",
+    "pages": 110
+  }
+]

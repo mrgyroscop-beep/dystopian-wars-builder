@@ -220,6 +220,14 @@ function ShipCatalog({
         </Link>
       </header>
 
+      {["Union", "Imperium"].includes(state.session.faction.label) ? (
+        <p role="note">
+          Официальные PDF-карточки обновлены 29.11.2026. Стоимость, названия и варианты в редакторе
+          пока используют предыдущий структурированный каталог. Для игры по новым правилам сверяйте
+          состав с <Link to="/reference">актуальным ORBAT</Link>.
+        </p>
+      ) : null}
+
       <div className="ship-library-filters" aria-label="Фильтры кораблей">
         <label>
           <span>Поиск</span>
@@ -291,14 +299,16 @@ function ShipCatalog({
                     >
                       <EyeIcon />
                     </button>
-                    <button
-                      aria-label={`Показать страницу ORBAT ${ship.name}`}
-                      onClick={() => setOrbat(ship)}
-                      title="Вырезанная страница ORBAT"
-                      type="button"
-                    >
-                      <OrbatPageIcon />
-                    </button>
+                    {ship.orbatPageUrl ? (
+                      <button
+                        aria-label={`Показать страницу ORBAT ${ship.name}`}
+                        onClick={() => setOrbat(ship)}
+                        title="Вырезанная страница ORBAT"
+                        type="button"
+                      >
+                        <OrbatPageIcon />
+                      </button>
+                    ) : null}
                   </div>
                   <div className="ship-library-row__price">
                     <strong>{ship.points}</strong>

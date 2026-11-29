@@ -23,13 +23,27 @@ SOURCES = {
     "crown": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Crown_Full-4.02c_W.pdf",
     "empire": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Empire_Full-4.01.pdf",
     "enlightened": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Enlightened-v4.01_W_Compressed-further.pdf",
-    "imperium": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Imperium_V4.01-Beta.pdf",
+    "imperium": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Imperium_V4.01.pdf",
     "sultanate": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Sultanate-4.01_W.pdf",
-    "union": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Union-4.00a_W.pdf"
+    "union": "https://www.warcradle.com/assets/warcradleGames/dystopianWars/factions/orbat/DW-ORBATS_Union-v4.01-BETA.pdf"
 }
 
 # Catalog spellings that differ from the official PDF's table of contents.
 INDEX_ALIASES = {
+    "springfieldcorvette": "princetoncorvette",
+    "akronrotor": "akronsentryrotor",
+    "chicagocruiser": "chicagobattlecruiser",
+    "europagrandconveyor": "europagrandconveyer",
+    "independencebattlecruiser": "independencegeneratorship",
+    "offshoredefenceplatform": "defenceplatformcoloradoclass",
+    "offshoreheavyplatform": "heavyplatformfreedomclass",
+    "offshoresupplyplatform": "supplyplatformoklahomaclass",
+    "philadelphiaheavyarccruiser": "philadelphiaarcbattlecruiser",
+    "senatorcommandcruiser": "senatorcommandbattlecruiser",
+    "ussindianapolisindependenceclassbattlecruiser": "ussindianapolisthesixstareagle",
+    "ussmexicoconstitutionclassbattleship": "ussmexicoteslasark",
+    "ussriograndeindependanceclassbattlecruiser": "ussriograndeprideoftheseawitch",
+
     "metzgervitruiviancolossus": "metzgervitruviancolossus",
     "smsskjaldenthedarkomen": "skjaldenthedarkomen",
     "ikuchiexosubmersiblecarier": "ikuchiexosubmersiblecarrier",

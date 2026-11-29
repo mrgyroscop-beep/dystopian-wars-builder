@@ -25,23 +25,23 @@ interface ReferenceEntry {
 
 const rules: readonly ReferenceEntry[] = [
   {
-    id: "rules-4-00",
+    id: "rules-4-01",
     kind: "rules",
     eyebrow: "Основной документ",
-    title: "Правила 4.00",
+    title: "Правила 4.01",
     summary: "Полные правила движения, действий, стрельбы, повреждений и сценариев.",
     meta: "PDF · English · Warcradle",
-    href: "/reference-pdf/rules-4-00",
+    href: "/reference-pdf/rules-4-01",
     action: "Читать внутри",
   },
   {
-    id: "glossary-4-04-beta",
+    id: "glossary-4-06-beta",
     kind: "rules",
     eyebrow: "Живой справочник",
-    title: "Rules Glossary 4.04 Beta",
+    title: "Rules Glossary 4.06 Beta",
     summary: "Актуальные свойства, системы и качества из профилей кораблей.",
-    meta: "PDF · English · обновлено 10.09.2026",
-    href: "/reference-pdf/glossary-4-04-beta",
+    meta: "PDF · English · обновлено 26.11.2026",
+    href: "/reference-pdf/glossary-4-06-beta",
     action: "Читать внутри",
   },
   {
@@ -53,6 +53,27 @@ const rules: readonly ReferenceEntry[] = [
     meta: "PDF · 12 страниц · English",
     href: "/reference-pdf/quick-reference",
     action: "Читать внутри",
+  },
+  {
+    id: "errata-4-01",
+    kind: "rules",
+    eyebrow: "Исправления",
+    title: "Errata 4.01",
+    summary: "Уточнения тарана, лимита действий отряда и эффекта Hazard.",
+    meta: "PDF · English · 24.11.2026",
+    href: "/reference-pdf/errata-4-01",
+    action: "Читать внутри",
+  },
+  {
+    id: "model-count-preview",
+    kind: "rules",
+    eyebrow: "Предварительные правила · Preview",
+    title: "Форматы игры и состав отрядов",
+    summary:
+      "Model Count Review: рекомендуемые лимиты 750 / 1500 / 2500 Points, размеры стола и таблицы количества моделей для всех фракций. Применяйте по договорённости: эти изменения ещё не включены в Rulebook 4.01.",
+    meta: "PDF · English · 27.10.2026 · Preview",
+    href: "/reference-pdf/model-count-preview",
+    action: "Читать рекомендации",
   },
 ];
 
@@ -149,7 +170,7 @@ export function ReferenceLibraryRoute({
         </div>
         <div className="reference-library__index" aria-label="Состав библиотеки">
           <span>
-            <b>{rules.length}</b> справочника
+            <b>{rules.length}</b> документов
           </span>
           <span>
             <b>{orbats.length}</b> фракций

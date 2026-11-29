@@ -207,6 +207,38 @@ export function NewRosterRoute(dependencies: CreateRosterDependencies) {
             </Field>
           </div>
 
+          <details className="panel">
+            <summary>Рекомендуемые форматы игры · Preview</summary>
+            <p>
+              Warcradle предлагает следующие форматы в Model Count Review от 27.10.2026. Средний
+              лимит — рекомендуемый. Это предварительные правила: согласуйте их с соперником.
+            </p>
+            <ul>
+              <li>
+                Small: 500 / <strong>750</strong> / 1000 Points; стол 36″ × 48″; рука 5 карт.
+              </li>
+              <li>
+                Standard: 1250 / <strong>1500</strong> / 2000 Points; стол 48″ × 48″; рука 6 карт.
+              </li>
+              <li>
+                Large: 2250 / <strong>2500</strong> / 3000 Points; стол 72″ × 48″; рука 7 карт.
+              </li>
+            </ul>
+            <p>
+              В preview число моделей зависит от масштаба, значение 0 запрещает отряд. Повторы
+              класса: до 2 отрядов в Battlefleet, Mainstay — до 3; Ubiquitous — до 3 или 4 для
+              Mainstay. Brevet Admiral за 10 Points позволяет Line-отряду стать Flagship только в
+              Small.
+            </p>
+            <p>
+              Эти ограничения preview не применяются автоматически к составу. В Rulebook 4.01
+              остаются прежние ограничения.
+            </p>
+            <a href="/reference-pdf/model-count-preview" target="_blank" rel="noreferrer">
+              Таблицы состава всех фракций — официальный PDF
+            </a>
+          </details>
+
           {saveError ? (
             <p className="form-submit-error" role="alert">
               Не удалось сохранить список на этом устройстве. Проверьте доступ к локальному

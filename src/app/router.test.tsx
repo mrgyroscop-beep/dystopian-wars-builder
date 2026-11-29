@@ -324,11 +324,11 @@ describe("application routes", () => {
 
     expect(screen.getByRole("heading", { level: 1, name: "Правила и ORBATs" })).toBeVisible();
     expect(screen.getByRole("link", { name: "Правила" })).toHaveAttribute("aria-current", "page");
-    expect(screen.getByText("Найдено материалов: 11")).toBeVisible();
+    expect(screen.getByText("Найдено материалов: 13")).toBeVisible();
     await user.click(screen.getAllByRole("button", { name: /Читать внутри/u })[0]!);
-    expect(screen.getByRole("region", { name: "Правила 4.00" })).toHaveAttribute(
+    expect(screen.getByRole("region", { name: "Правила 4.01" })).toHaveAttribute(
       "data-source",
-      "/reference-pdf/rules-4-00",
+      "/reference-pdf/rules-4-01",
     );
     await user.click(screen.getByRole("button", { name: "Закрыть" }));
     await user.click(screen.getByRole("button", { name: "ORBATS" }));
