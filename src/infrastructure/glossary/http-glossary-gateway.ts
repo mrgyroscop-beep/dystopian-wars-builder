@@ -9,7 +9,7 @@ export function createHttpGlossaryGateway(fetcher: typeof fetch = fetch): Glossa
   return {
     contractVersion: 1,
     list() {
-      glossaryPromise ??= fetcher("/api/glossary?translations=ru-v1", {
+      glossaryPromise ??= fetcher("/api/glossary?translations=ru-v2", {
         headers: { Accept: "application/json" },
       })
         .then(async (response) => {

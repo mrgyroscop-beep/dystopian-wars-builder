@@ -25,6 +25,7 @@
     "vitest.worker.config.ts",
     "scripts/domain/**/*.ts",
     "scripts/catalog/**/*.ts",
+    "scripts/assistant/**/*.ts",
     "playwright.config.ts",
     "e2e/**/*.ts"
   ]
